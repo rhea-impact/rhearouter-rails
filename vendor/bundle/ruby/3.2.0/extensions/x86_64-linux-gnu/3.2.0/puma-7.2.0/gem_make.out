@@ -1,0 +1,24 @@
+current directory: /home/djshanklin/repos/rhearouter-rails/vendor/bundle/ruby/3.2.0/gems/puma-7.2.0/ext/puma_http11
+/usr/bin/ruby3.2 -I/usr/lib/ruby/vendor_ruby extconf.rb
+checking for BIO_read() in -llibcrypto... no
+checking for BIO_read() in -lcrypto... no
+checking for BIO_read() in -llibeay32... no
+** Puma will be compiled without SSL support
+creating Makefile
+
+current directory: /home/djshanklin/repos/rhearouter-rails/vendor/bundle/ruby/3.2.0/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260205-3920421-s775dk sitelibdir\=./.gem.20260205-3920421-s775dk clean
+
+current directory: /home/djshanklin/repos/rhearouter-rails/vendor/bundle/ruby/3.2.0/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260205-3920421-s775dk sitelibdir\=./.gem.20260205-3920421-s775dk
+compiling http11_parser.c
+compiling mini_ssl.c
+compiling puma_http11.c
+linking shared-object puma/puma_http11.so
+
+current directory: /home/djshanklin/repos/rhearouter-rails/vendor/bundle/ruby/3.2.0/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260205-3920421-s775dk sitelibdir\=./.gem.20260205-3920421-s775dk install
+/usr/bin/install -c -m 0755 puma_http11.so ./.gem.20260205-3920421-s775dk/puma
+
+current directory: /home/djshanklin/repos/rhearouter-rails/vendor/bundle/ruby/3.2.0/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260205-3920421-s775dk sitelibdir\=./.gem.20260205-3920421-s775dk clean
