@@ -31,6 +31,6 @@ Rails.application.configure do
   config.active_record.dump_schema_after_migration = false
 
   # Enable DNS rebinding protection
-  config.hosts << "dsthink.tail813f4e.ts.net"
+  config.hosts << "dsthink.tail0ffb4a.ts.net"
   config.hosts << /.*\.ts\.net\z/
 end

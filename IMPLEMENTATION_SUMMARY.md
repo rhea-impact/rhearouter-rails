@@ -302,7 +302,7 @@ sudo systemctl start rhearouter-rails
 tailscale serve --bg http://127.0.0.1:3000
 
 # Test
-curl https://dsthink.tail813f4e.ts.net/health
+curl https://dsthink.tail0ffb4a.ts.net/health
 ```
 
 ---
